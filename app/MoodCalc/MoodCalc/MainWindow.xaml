@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Window
+    x:Class="MoodCalc.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:MoodCalc"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:controls="using:Microsoft.UI.Xaml.Controls"
+    mc:Ignorable="d"
+    Title="Sales Call">
+
+    <Window.SystemBackdrop>
+        <MicaBackdrop />
+    </Window.SystemBackdrop>
+
+    <Grid Padding="32">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto" />
+            <ColumnDefinition Width="40" />
+            <ColumnDefinition Width="Auto" />
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+
+        <!-- Sales Guy Section -->
+        <StackPanel Grid.Column="0" Width="480">
+            <TextBlock Text="Joe (Sales Guy)"
+                       FontSize="20"
+                       FontWeight="SemiBold"
+                       Margin="0,0,0,12" />
+
+            <Border Background="#F3F3F3"
+                    CornerRadius="8"
+                    Width="480"
+                    Height="480">
+                <Image Source="Images/SalesGuy.jpg"
+                       Stretch="UniformToFill" />
+            </Border>
+
+            <Border Background="#F6F6F6"
+                    CornerRadius="8"
+                    Padding="16"
+                    Margin="0,16,0,0">
+                <TextBlock FontSize="14"
+                           TextWrapping="Wrap"
+                           Foreground="#242424">
+                    <Run Text="Assistant: "
+                         FontWeight="SemiBold"
+                         Foreground="#0078D4" />
+                    <Run x:Name="AssistantMessage"
+                         Text="Steady as she goes" />
+                </TextBlock>
+            </Border>
+
+            <StackPanel Orientation="Horizontal"
+                        HorizontalAlignment="Center"
+                        Spacing="16"
+                        Margin="0,20,0,0">
+                <Border Background="#E1E1E1"
+                        Width="56"
+                        Height="56"
+                        CornerRadius="28">
+                    <FontIcon Glyph="&#xE720;"
+                              FontSize="24"
+                              Foreground="#605E5C"
+                              HorizontalAlignment="Center"
+                              VerticalAlignment="Center" />
+                </Border>
+                <Border Background="#D13438"
+                        Width="56"
+                        Height="56"
+                        CornerRadius="28">
+                    <FontIcon Glyph="&#xE778;"
+                              FontSize="24"
+                              Foreground="White"
+                              HorizontalAlignment="Center"
+                              VerticalAlignment="Center" />
+                </Border>
+            </StackPanel>
+        </StackPanel>
+
+        <!-- Client Section -->
+        <StackPanel Grid.Column="2" Width="480">
+            <TextBlock Text="Jessy (Client)"
+                       FontSize="20"
+                       FontWeight="SemiBold"
+                       Margin="0,0,0,12" />
+
+            <Border Background="#F3F3F3"
+                    CornerRadius="8"
+                    Width="480"
+                    Height="480">
+                <Grid x:Name="CameraContainer">
+                    <Image x:Name="CameraPreview" Stretch="UniformToFill" />
+                </Grid>
+            </Border>
+
+            <Border Background="#F6F6F6"
+                    CornerRadius="8"
+                    Padding="16"
+                    Margin="0,16,0,0">
+                <StackPanel>
+                    <TextBlock Text="Mood:"
+                               FontSize="12"
+                               Foreground="#605E5C"
+                               Margin="0,0,0,4" />
+                    <TextBlock x:Name="OverallMoodText"
+                               Text="Detecting..."
+                               FontSize="24"
+                               FontWeight="SemiBold"
+                               Foreground="#242424" />
+                </StackPanel>
+            </Border>
+
+            <!-- Mood Graphs -->
+            <Grid Margin="0,24,0,0" Height="120">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="8" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="8" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="8" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+
+                <!-- Happy Graph -->
+                <StackPanel Grid.Column="0">
+                    <TextBlock Text="Happy"
+                               FontSize="12"
+                               Foreground="#605E5C"
+                               Margin="0,0,0,4" />
+                    <Border Background="#F3F3F3"
+                            CornerRadius="4"
+                            Height="80">
+                        <Canvas x:Name="HappyGraph" />
+                    </Border>
+                </StackPanel>
+
+                <!-- Sad Graph -->
+                <StackPanel Grid.Column="2">
+                    <TextBlock Text="Sad"
+                               FontSize="12"
+                               Foreground="#605E5C"
+                               Margin="0,0,0,4" />
+                    <Border Background="#F3F3F3"
+                            CornerRadius="4"
+                            Height="80">
+                        <Canvas x:Name="SadGraph" />
+                    </Border>
+                </StackPanel>
+
+                <!-- Neutral Graph -->
+                <StackPanel Grid.Column="4">
+                    <TextBlock Text="Neutral"
+                               FontSize="12"
+                               Foreground="#605E5C"
+                               Margin="0,0,0,4" />
+                    <Border Background="#F3F3F3"
+                            CornerRadius="4"
+                            Height="80">
+                        <Canvas x:Name="NeutralGraph" />
+                    </Border>
+                </StackPanel>
+
+                <!-- Surprised Graph -->
+                <StackPanel Grid.Column="6">
+                    <TextBlock Text="Surprised"
+                               FontSize="12"
+                               Foreground="#605E5C"
+                               Margin="0,0,0,4" />
+                    <Border Background="#F3F3F3"
+                            CornerRadius="4"
+                            Height="80">
+                        <Canvas x:Name="SurpriseGraph" />
+                    </Border>
+                </StackPanel>
+            </Grid>
+        </StackPanel>
+    </Grid>
+</Window>

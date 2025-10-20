@@ -1,0 +1,57 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{C7167F0D-BC9F-4E6E-AFE1-012C56B48DB5}") = "MoodCalc (Package)", "MoodCalc\MoodCalc (Package)\MoodCalc (Package).wapproj", "{84165F38-0AC7-45CE-9B28-743F69FEEBF5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MoodCalc", "MoodCalc\MoodCalc\MoodCalc.csproj", "{49E806FD-1B07-4A67-9F03-B321DED61649}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|ARM64 = Debug|ARM64
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|ARM64 = Release|ARM64
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{84165F38-0AC7-45CE-9B28-743F69FEEBF5}.Debug|ARM64.ActiveCfg = Debug|ARM64
+		{84165F38-0AC7-45CE-9B28-743F69FEEBF5}.Debug|ARM64.Build.0 = Debug|ARM64
+		{84165F38-0AC7-45CE-9B28-743F69FEEBF5}.Debug|ARM64.Deploy.0 = Debug|ARM64
+		{84165F38-0AC7-45CE-9B28-743F69FEEBF5}.Debug|x64.ActiveCfg = Debug|x64
+		{84165F38-0AC7-45CE-9B28-743F69FEEBF5}.Debug|x64.Build.0 = Debug|x64
+		{84165F38-0AC7-45CE-9B28-743F69FEEBF5}.Debug|x64.Deploy.0 = Debug|x64
+		{84165F38-0AC7-45CE-9B28-743F69FEEBF5}.Debug|x86.ActiveCfg = Debug|x86
+		{84165F38-0AC7-45CE-9B28-743F69FEEBF5}.Debug|x86.Build.0 = Debug|x86
+		{84165F38-0AC7-45CE-9B28-743F69FEEBF5}.Debug|x86.Deploy.0 = Debug|x86
+		{84165F38-0AC7-45CE-9B28-743F69FEEBF5}.Release|ARM64.ActiveCfg = Release|ARM64
+		{84165F38-0AC7-45CE-9B28-743F69FEEBF5}.Release|ARM64.Build.0 = Release|ARM64
+		{84165F38-0AC7-45CE-9B28-743F69FEEBF5}.Release|ARM64.Deploy.0 = Release|ARM64
+		{84165F38-0AC7-45CE-9B28-743F69FEEBF5}.Release|x64.ActiveCfg = Release|x64
+		{84165F38-0AC7-45CE-9B28-743F69FEEBF5}.Release|x64.Build.0 = Release|x64
+		{84165F38-0AC7-45CE-9B28-743F69FEEBF5}.Release|x64.Deploy.0 = Release|x64
+		{84165F38-0AC7-45CE-9B28-743F69FEEBF5}.Release|x86.ActiveCfg = Release|x86
+		{84165F38-0AC7-45CE-9B28-743F69FEEBF5}.Release|x86.Build.0 = Release|x86
+		{84165F38-0AC7-45CE-9B28-743F69FEEBF5}.Release|x86.Deploy.0 = Release|x86
+		{49E806FD-1B07-4A67-9F03-B321DED61649}.Debug|ARM64.ActiveCfg = Debug|ARM64
+		{49E806FD-1B07-4A67-9F03-B321DED61649}.Debug|ARM64.Build.0 = Debug|ARM64
+		{49E806FD-1B07-4A67-9F03-B321DED61649}.Debug|x64.ActiveCfg = Debug|x64
+		{49E806FD-1B07-4A67-9F03-B321DED61649}.Debug|x64.Build.0 = Debug|x64
+		{49E806FD-1B07-4A67-9F03-B321DED61649}.Debug|x86.ActiveCfg = Debug|x86
+		{49E806FD-1B07-4A67-9F03-B321DED61649}.Debug|x86.Build.0 = Debug|x86
+		{49E806FD-1B07-4A67-9F03-B321DED61649}.Release|ARM64.ActiveCfg = Release|ARM64
+		{49E806FD-1B07-4A67-9F03-B321DED61649}.Release|ARM64.Build.0 = Release|ARM64
+		{49E806FD-1B07-4A67-9F03-B321DED61649}.Release|x64.ActiveCfg = Release|x64
+		{49E806FD-1B07-4A67-9F03-B321DED61649}.Release|x64.Build.0 = Release|x64
+		{49E806FD-1B07-4A67-9F03-B321DED61649}.Release|x86.ActiveCfg = Release|x86
+		{49E806FD-1B07-4A67-9F03-B321DED61649}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9C0CB352-7C2E-459D-AB57-5938ACFB8333}
+	EndGlobalSection
+EndGlobal
